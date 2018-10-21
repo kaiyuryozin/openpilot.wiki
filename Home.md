@@ -13,3 +13,14 @@ openpilotはオープンソースの駆動エージェントです。
 現在、openpilotはEON Dashcam DevKitをサポートしています。 他のプラットフォームもサポートしたいと考えています。  
 
 NEOSセットアップ中にhttps://openpilot.comma.aiと入力して、neoデバイスにopenpilotをインストールします。  
+
+# Testing on PC
+
+基本的なシミュレーションを実行し、さまざまなシナリオでオープンパイロットの動作のレポートを生成するための基本的なインフラストラクチャがあります。  
+
+##作業ドッカーが必要です
+```
+./run_docker_tests.sh
+```
+結果のプロットは、`selfdrive/test/tests/plant/out/longitudinal/index.html`に表示されます。  
+
